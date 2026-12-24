@@ -1,0 +1,6 @@
+model,cpu,price_rub,cpu_mark,ram_gb,ssd_gb,battery_wh,weight_kg,screen_score,spec_source,cpu_source
+Acer Aspire Go AG15-21PT-R5GQ,AMD Ryzen 5 7520U,64010,8896,8,512,53,1.73,2,https://www.citilink.ru/product/noutbuk-acer-aspire-go-ag15-21pt-r5gq-ryzen-5-7520u-8gb-ssd512gb-610m-2207967/,https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+5+7520U
+HP 15-fc0025ny,AMD Ryzen 5 7520U,65990,8896,16,512,41,1.59,2,https://www.citilink.ru/product/noutbuk-hp-15-fc0025ny-ryzen-5-7520u-16gb-ssd512gb-15-6-ips-fhd-dos-si-2225341/,https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+5+7520U
+Lenovo V15 G5 IRL i5 8/512,Intel Core i5-13420H,64990,16707,8,512,47,1.61,1,https://www.citilink.ru/product/noutbuk-lenovo-v15-g5-irl-i5-13420h-8gb-ssd512gb-15-6-tn-fhd-noos-grey-2196565/,https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i5-13420H
+MSI Modern 15 F1MG-1433XRUY,Intel Core 5 120U,85990,14821,16,512,46.8,1.7,2,https://www.citilink.ru/product/noutbuk-msi-modern-15-f1mg-1433xruy-core-5-120u-16gb-ssd512gb-15-6-ips-2093817/,https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+5+120U
+MAIBENBEN M16B-R777UM (16/1TB),AMD Ryzen 7 7730U,79990,16809,16,1024,55,1.89,2,https://www.citilink.ru/product/noutbuk-maibenben-m16b-r777um-ryzen-5-7730u-16gb-ssd1tb-16-ips-fhd-w11-2179135/properties/,https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+7730U
